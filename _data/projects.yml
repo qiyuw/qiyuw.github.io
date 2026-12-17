@@ -1,5 +1,5 @@
 # Featured research: first / co-first author or corresponding author papers only.
-# - venue, image, paper_url, code_url, data_url, and project_url are optional.
+# - venue, image, paper_url, code_url, model_url, data_url, and project_url are optional.
 # - Leave unavailable optional links as ""; they are not shown on the homepage.
 # - Put images under /images/projects/.
 # - Add only verified public resources; announced but unavailable repositories stay empty.
@@ -10,18 +10,19 @@
   venue: "NeurIPS 2026"
   description: "Learning from training-only privileged modalities through structured probing, improving multimodal LLMs when only one modality is available at inference."
   image: "images/projects/mop.png"
-  paper_url: "https://arxiv.org/abs/2607.08839"
-  code_url: ""
-  data_url: ""
-  project_url: ""
+  paper_url: "https://neurips.cc/virtual/2026/poster/152647"
+  code_url: "https://github.com/sony/MoP"
+  model_url: "https://huggingface.co/dreilly/Mixture-of-Probes"
+  data_url: "https://huggingface.co/datasets/dreilly/MoP-ADL-eval"
+  project_url: "https://dominickrei.github.io/Mixture-of-Probes/"
 
 - title: "MCA"
   short_title: "MCA"
   venue: "EMNLP 2026 Main, Oral"
   description: "Modality composition awareness reduces modality shortcuts and improves composed multimodal retrieval under distribution shifts."
   image: "images/projects/mca.png"
-  paper_url: "https://arxiv.org/abs/2510.15543"
-  code_url: ""
+  paper_url: "https://aclanthology.org/2026.emnlp-main.246/"
+  code_url: "https://github.com/sony/syn-omni#mca"
   data_url: ""
   project_url: ""
 
@@ -31,10 +32,18 @@
   venue: "EMNLP 2026 Main"
   description: "Feature-level distillation transfers knowledge from multimodal LLMs to CLIP, improving compositional understanding and vision-language representations."
   image: "images/projects/mllmclip.png"
-  paper_url: "https://arxiv.org/abs/2608.25575"
+  paper_url: "https://aclanthology.org/2026.emnlp-main.1187/"
   code_url: ""
   data_url: ""
   project_url: ""
+
+- title: "Syn-Omni"
+  short_title: "Syn-Omni"
+  venue: "EMNLP 2026 Findings"
+  description: "Syn-Omni combines shared and modality-specific LoRA adapters to improve retrieval across images, video, and audio."
+  image: "images/projects/syn-omni.svg"
+  paper_url: "https://aclanthology.org/2026.findings-emnlp.1178/"
+  code_url: "https://github.com/sony/syn-omni"
 
 - title: "MusTBench"
   short_title: "MusT"
