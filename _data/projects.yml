@@ -1,56 +1,108 @@
-# Featured research: first / co-first author or corresponding author papers only.
-# - venue, image, paper_url, code_url, model_url, data_url, and project_url are optional.
-# - Leave unavailable optional links as ""; they are not shown on the homepage.
-# - Put images under /images/projects/.
-# - Add only verified public resources; announced but unavailable repositories stay empty.
+# Each main project stays visible. Related papers expand independently.
+# List public resources in display order, with Paper first.
 
 # Original mop.png: https://arxiv.org/html/2607.08839v1/teaser.png
 - title: "Mixture of Probes"
   short_title: "MoP"
   venue: "NeurIPS 2026"
-  description: "Learning from training-only privileged modalities through structured probing, improving multimodal LLMs when only one modality is available at inference."
   image: "images/projects/mop.svg"
-  paper_url: "https://neurips.cc/virtual/2026/poster/152647"
-  code_url: "https://github.com/sony/MoP"
-  model_url: "https://huggingface.co/dreilly/Mixture-of-Probes"
-  data_url: "https://huggingface.co/datasets/dreilly/MoP-ADL-eval"
-  project_url: "https://dominickrei.github.io/Mixture-of-Probes/"
+  image_alt: "Mixture of Probes. Shared and modality-specific probes read each encoder layer."
+  description: "Learning from training-only privileged modalities through structured probing, improving multimodal LLMs when only one modality is available at inference."
+  links:
+    Paper: "https://neurips.cc/virtual/2026/poster/152647"
+    Code: "https://github.com/sony/MoP"
+    Model: "https://huggingface.co/dreilly/Mixture-of-Probes"
+    Data: "https://huggingface.co/datasets/dreilly/MoP-ADL-eval"
+    Project: "https://dominickrei.github.io/Mixture-of-Probes/"
 
 - title: "MCA"
-  short_title: "MCA"
-  venue: "EMNLP 2026 Main, Oral"
-  description: "Modality composition awareness reduces modality shortcuts and improves composed multimodal retrieval under distribution shifts."
-  image: "images/projects/mca.svg"
-  paper_url: "https://aclanthology.org/2026.emnlp-main.246/"
-  code_url: "https://github.com/sony/syn-omni#mca"
-  data_url: ""
-  project_url: ""
-
-# Original mllmclip.png: https://arxiv.org/html/2608.25575v1/main3.png
-- title: "MLLMCLIP"
-  short_title: "MLLMCLIP"
   venue: "EMNLP 2026 Main"
-  description: "Feature-level distillation transfers knowledge from multimodal LLMs to CLIP, improving compositional understanding and vision-language representations."
-  image: "images/projects/mllmclip.svg"
-  paper_url: "https://aclanthology.org/2026.emnlp-main.1187/"
-  code_url: ""
-  data_url: ""
-  project_url: ""
-
-- title: "Syn-Omni"
-  short_title: "Syn-Omni"
-  venue: "EMNLP 2026 Findings"
-  description: "Syn-Omni combines shared and modality-specific LoRA adapters to improve retrieval across images, video, and audio."
-  image: "images/projects/syn-omni.svg"
-  paper_url: "https://aclanthology.org/2026.findings-emnlp.1178/"
-  code_url: "https://github.com/sony/syn-omni"
+  oral: true
+  image: "images/projects/mca.svg"
+  image_alt: "A car and a text edit together determine the correct image."
+  description: "Modality composition awareness reduces modality shortcuts and improves composed multimodal retrieval under distribution shifts."
+  links:
+    Paper: "https://aclanthology.org/2026.emnlp-main.246/"
+    Code: "https://github.com/sony/syn-omni#mca"
+  related:
+    # Original mllmclip.png: https://arxiv.org/html/2608.25575v1/main3.png
+    - title: "MLLMCLIP"
+      venue: "EMNLP 2026 Main"
+      image: "images/projects/mllmclip.svg"
+      description: "Distills features from a multimodal language model into CLIP to improve compositional understanding."
+      links:
+        Paper: "https://aclanthology.org/2026.emnlp-main.1187/"
+    - title: "Syn-Omni"
+      venue: "EMNLP 2026 Findings"
+      image: "images/projects/syn-omni.svg"
+      description: "Combines shared and modality-specific LoRA adapters for retrieval across images, video and audio."
+      links:
+        Paper: "https://aclanthology.org/2026.findings-emnlp.1178/"
+        Code: "https://github.com/sony/syn-omni"
+    - title: "Bi-Aug"
+      venue: "ICCV 2025 Workshop"
+      image: "images/projects/bi-aug.svg"
+      description: "Changes object attributes in both images and captions to reduce reporting bias."
+      links:
+        Paper: "https://doi.org/10.1109/ICCVW69036.2025.00432"
 
 - title: "MusTBench"
-  short_title: "MusT"
   venue: "Preprint 2026"
-  description: "A music-expert-validated benchmark with five temporal grounding tasks, paired with MusT training to improve temporal understanding in music LLMs."
   image: "images/projects/mustbench.svg"
-  paper_url: "https://arxiv.org/abs/2605.29300"
-  code_url: "https://github.com/sony/MusTBench"
-  data_url: "https://github.com/sony/MusTBench/tree/main/benchmarks"
-  project_url: "https://daeyongkwon98.github.io/mustbench/"
+  image_alt: "A music timeline highlights the first electric guitar passage."
+  description: "A music-expert-validated benchmark with five temporal grounding tasks, paired with MusT training to improve temporal understanding in music LLMs."
+  links:
+    Paper: "https://arxiv.org/abs/2605.29300"
+    Code: "https://github.com/sony/MusTBench"
+    Data: "https://github.com/sony/MusTBench/tree/main/benchmarks"
+    Project: "https://daeyongkwon98.github.io/mustbench/"
+
+- title: "WSPAlign"
+  venue: "ACL 2023 Main"
+  image: "images/projects/wspalign.svg"
+  image_alt: "Daily in English aligns to the French span chaque jour."
+  description: "WSPAlign learns to align words across languages by predicting matching spans in loosely paired paragraphs."
+  links:
+    Paper: "https://aclanthology.org/2023.acl-long.621/"
+    Code: "https://github.com/qiyuw/WSPAlign"
+    Models: "https://github.com/qiyuw/WSPAlign#model-list"
+    Data: "https://github.com/qiyuw/WSPAlign#data-preparation"
+  related:
+    - title: "WAP"
+      venue: "EMNLP 2024 Main"
+      oral: true
+      image: "images/projects/wap.svg"
+      description: "Uses WSPAlign to rank translations for preference training and reduce omissions."
+      links:
+        Paper: "https://aclanthology.org/2024.emnlp-main.188/"
+    - title: "WACSE"
+      venue: "NAACL 2024 Findings"
+      image: "images/projects/wacse.svg"
+      description: "Uses word pairs from WSPAlign to improve sentence embeddings for low-resource languages."
+      links:
+        Paper: "https://aclanthology.org/2024.findings-naacl.204/"
+
+- title: "PCL"
+  venue: "EMNLP 2022 Main"
+  image: "images/projects/pcl.svg"
+  image_alt: "Two peer encoders share information across diverse sentence augmentations."
+  description: "Two peer encoders learn sentence embeddings by comparing groups of differently augmented sentences."
+  links:
+    Paper: "https://aclanthology.org/2022.emnlp-main.826/"
+    Code: "https://github.com/qiyuw/PeerCL"
+    Model: "https://huggingface.co/qiyuw/pcl-bert-base-uncased"
+  related:
+    - title: "MPCL"
+      venue: "EACL 2024 Main"
+      image: "images/projects/mpcl.svg"
+      description: "Treats translations of a sentence into several languages as positive examples in contrastive learning."
+      links:
+        Paper: "https://aclanthology.org/2024.eacl-long.59/"
+
+- title: "TNF"
+  venue: "ICLR 2021"
+  image: "images/projects/tnf.svg"
+  image_alt: "A note records context for the rare word quokka and is read at its next occurrence."
+  description: "Taking Notes on the Fly stores context for rare words during language model pretraining and reuses it when those words reappear."
+  links:
+    Paper: "https://openreview.net/forum?id=lU5Rs_wCweN"

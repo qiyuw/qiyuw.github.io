@@ -1,0 +1,5 @@
+<div class="project-links">
+  {% for resource in include.paper.links %}
+  <a href="{{ resource[1] | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ include.paper.title | escape }} {{ resource[0] | escape }}">{{ resource[0] | escape }}</a>
+  {% endfor %}
+</div>

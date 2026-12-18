@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">WAP · Word Alignment as Preference</title>
+  <desc id="desc">Alignments indicate which source words each candidate translation covers. The upper candidate covers all three, while the lower one drops the middle word.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <defs>
+    <g id="source">
+      <rect width="53" height="24" rx="6" fill="#527fbe"/>
+      <rect x="65" width="53" height="24" rx="6" fill="#d77d37"/>
+      <rect x="130" width="53" height="24" rx="6" fill="#258b79"/>
+    </g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6">
+    <path d="M50 47l65 38M115 47L50 85M180 47v38M50 155l20 38M180 155l-20 38" stroke="#60758f"/>
+    <path d="M115 155v22" stroke="#c24d4b" stroke-dasharray="4 10"/>
+    <path d="M22 119h277" stroke="#ced9e5" stroke-width="3"/>
+  </g>
+  <use xlink:href="#source" x="24" y="19"/>
+  <use xlink:href="#source" x="24" y="130"/>
+  <g>
+    <rect x="24" y="80" width="53" height="24" rx="6" fill="#d77d37"/>
+    <rect x="89" y="80" width="53" height="24" rx="6" fill="#527fbe"/>
+    <rect x="154" y="80" width="53" height="24" rx="6" fill="#258b79"/>
+    <rect x="43" y="192" width="53" height="24" rx="6" fill="#527fbe"/>
+    <rect x="134" y="192" width="53" height="24" rx="6" fill="#258b79"/>
+  </g>
+  <circle cx="268" cy="62" r="34" fill="#238475"/>
+  <circle cx="268" cy="176" r="34" fill="#c5584e"/>
+  <path d="M251 62l12 12 23-25M255 163l26 26m0-26-26 26" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

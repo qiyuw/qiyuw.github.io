@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">TNF · Taking Notes on the Fly</title>
+  <desc id="desc">The model writes a contextual note for a rare word, quokka, and reads the note the next time the word appears during pre-training.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#f5f8fc" stroke="#b4c3d6" stroke-width="2.5">
+      <rect x="11" y="13" width="166" height="74" rx="8"/>
+      <rect x="11" y="153" width="166" height="74" rx="8"/>
+    </g>
+    <path d="M26 31h32m13 0h49m14 0h28M26 62h22m-22 118h26m83 0h28M26 209h51m12 0h26m13 0h33" stroke="#a7b9ce" stroke-width="9"/>
+    <g fill="#e6eefa" stroke="#648ac4" stroke-width="2.4">
+      <rect x="58" y="44" width="107" height="34" rx="5"/>
+      <rect x="28" y="162" width="104" height="34" rx="5"/>
+    </g>
+    <path d="M186 47h73v21m-8-8 8 8 8-8M259 174v18h-73m8-8-8 8 8 8" fill="none" stroke="#54667a" stroke-width="4"/>
+    <path d="M211 84h76l21 22v49q0 4-5 4h-92q-4 0-4-4V88q0-4 4-4z" transform="translate(-9 9)" fill="#fce5d2" stroke="#cf7e41" stroke-width="2.6"/>
+    <path d="M212 76h74l22 22v52q0 4-4 4h-92q-5 0-5-4V81q0-5 5-5z" fill="#fff1db" stroke="#be6a2e" stroke-width="3"/>
+    <path d="M286 76v22h22" stroke="#be6a2e" fill="#f6c496" stroke-width="3"/>
+    <path d="M222 103h45m-45 15h69m-69 15h54" stroke="#bd702e" stroke-width="5"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#2a568c" font-weight="bold">
+    <text x="111" y="69">quokka</text><text x="80" y="187">quokka</text>
+  </g>
+  <g fill="#243950" font-family="Arial, sans-serif" font-size="23" text-anchor="middle">
+    <text x="230" y="36">Write</text><text x="230" y="221">Read</text><text x="94" y="128">Rare word</text>
+  </g>
+</svg>

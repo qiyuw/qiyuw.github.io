@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">MPCL · Multilingual positives</title>
+  <desc id="desc">Translations of an English sentence in multiple languages form a set of positive examples in contrastive learning.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M161 45L55 188h213z" stroke="#a7b7cc" stroke-width="5" stroke-dasharray="7 12"/>
+    <path d="M161 127V43M161 127L54 186M161 127l107 59" stroke="#58728d" stroke-width="7"/>
+  </g>
+  <g fill="#c4cfdc">
+    <circle cx="40" cy="82" r="11"/><circle cx="281" cy="59" r="11"/>
+    <circle cx="250" cy="95" r="8"/><circle cx="174" cy="219" r="9"/><circle cx="87" cy="42" r="8"/>
+  </g>
+  <g stroke-width="4.5">
+    <circle cx="161" cy="127" r="39" fill="#4977bb" stroke="#4977bb"/>
+    <circle cx="161" cy="41" r="33" fill="#fce5d2" stroke="#c87338"/>
+    <circle cx="55" cy="188" r="35" fill="#d4f2eb" stroke="#238475"/>
+    <circle cx="267" cy="188" r="35" fill="#f0eafa" stroke="#9272bd"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#243950" font-weight="bold" font-size="32">
+    <text x="161" y="138" fill="#fff">EN</text><text x="161" y="52">FR</text>
+    <text x="55" y="199">DE</text><text x="267" y="199">ES</text>
+  </g>
+</svg>

@@ -62,28 +62,40 @@ I have published papers [More](/pubs) at conferences such as ACL, EMNLP, NAACL, 
 
 </div>
 
-## Recent Research
+## Selected Research
 
 <div class="project-list">
 {% for project in site.data.projects %}
-  <article class="project-item">
+  <article class="project-item" aria-labelledby="project-{{ forloop.index }}">
     {% if project.image %}
-    <img class="project-image" src="{{ project.image | relative_url }}" alt="{{ project.title }} thumbnail">
+    <img class="project-image" width="112" height="84" src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}">
     {% else %}
-    <div class="project-image project-placeholder" aria-hidden="true">{{ project.short_title | default: project.title }}</div>
+    <div class="project-image project-placeholder" aria-hidden="true">{{ project.short_title | default: project.title | escape }}</div>
     {% endif %}
     <div class="project-body">
-      <h3>{{ project.title }}</h3>
-      {% if project.venue and project.venue != "" %}<p class="project-venue">{{ project.venue }}</p>{% endif %}
-      <p>{{ project.description }}</p>
-      <p class="project-links">
-        {% assign rendered_link = false %}
-        {% if project.paper_url and project.paper_url != "" %}{% if rendered_link %}<span aria-hidden="true">/</span>{% endif %}<a href="{{ project.paper_url }}">Paper</a>{% assign rendered_link = true %}{% endif %}
-        {% if project.code_url and project.code_url != "" %}{% if rendered_link %}<span aria-hidden="true">/</span>{% endif %}<a href="{{ project.code_url }}">Code</a>{% assign rendered_link = true %}{% endif %}
-        {% if project.model_url and project.model_url != "" %}{% if rendered_link %}<span aria-hidden="true">/</span>{% endif %}<a href="{{ project.model_url }}">Model</a>{% assign rendered_link = true %}{% endif %}
-        {% if project.data_url and project.data_url != "" %}{% if rendered_link %}<span aria-hidden="true">/</span>{% endif %}<a href="{{ project.data_url }}">Data</a>{% assign rendered_link = true %}{% endif %}
-        {% if project.project_url and project.project_url != "" %}{% if rendered_link %}<span aria-hidden="true">/</span>{% endif %}<a href="{{ project.project_url }}">Project</a>{% endif %}
-      </p>
+      <h3 id="project-{{ forloop.index }}">
+        <a class="paper-heading" href="{{ project.links.Paper | escape }}" target="_blank" rel="noopener noreferrer">
+          {% include paper-heading.html paper=project %}
+        </a>
+      </h3>
+      {% if project.related %}
+      <div class="related-papers" role="group" aria-label="Related to {{ project.title | escape }}">
+        {% for paper in project.related %}
+        <details>
+          <summary class="paper-heading">{% include paper-heading.html paper=paper %}</summary>
+          <div class="paper-preview">
+            <img width="74" height="56" src="{{ paper.image | relative_url }}" alt="" loading="lazy">
+            <div>
+              <p>{{ paper.description | escape }}</p>
+              {% include paper-links.html paper=paper %}
+            </div>
+          </div>
+        </details>
+        {% endfor %}
+      </div>
+      {% endif %}
+      <p class="project-description">{{ project.description | escape }}</p>
+      {% include paper-links.html paper=project %}
     </div>
   </article>
 {% endfor %}

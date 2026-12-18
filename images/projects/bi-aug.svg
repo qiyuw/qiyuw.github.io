@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">Bi-Aug · Image and caption augmentation</title>
+  <desc id="desc">The apple changes color together with its caption. Swapping the two captions would produce hard negatives.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <defs>
+    <g id="apple">
+      <path d="M74 56c-9-10-32-12-44-2-22 17-11 69 8 83 18 13 26-1 39 1 17 3 28 10 42-10 17-24 26-63 4-76-18-11-37-5-49 4Z" fill="currentColor"/>
+      <path d="M76 58q0-19-11-34" stroke="#704627" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M78 45q6-30 41-27-10 27-41 27Z" fill="#238475"/>
+      <path d="M35 83q0-14 14-19" stroke="#fff" stroke-opacity=".74" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <g stroke-width="3">
+    <rect x="10" y="10" width="141" height="143" rx="12" fill="#fff0e8" stroke="#e9c9bd"/>
+    <rect x="169" y="10" width="141" height="143" rx="12" fill="#e6eefa" stroke="#b7ccea"/>
+  </g>
+  <use xlink:href="#apple" x="4" color="#d75641"/>
+  <use xlink:href="#apple" x="163" color="#4875c3"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="32" fill="#243950">
+    <text x="80" y="189" fill="#b74232" font-weight="bold">red</text><text x="80" y="222">apple</text>
+    <text x="239" y="189" fill="#3163aa" font-weight="bold">blue</text><text x="239" y="222">apple</text>
+  </g>
+</svg>

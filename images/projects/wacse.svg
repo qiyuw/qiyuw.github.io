@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" width="320" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">WACSE · Word alignment for cross-lingual sentence embeddings</title>
+  <desc id="desc">Corresponding words in parallel sentences help bring their sentence embeddings closer.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke="#60758f" fill="none" stroke-width="5" stroke-linejoin="round">
+    <path d="M56 138l53 48M109 138l-53 48M162 138l53 48M215 138l-53 48" stroke="#8194a8"/>
+    <path d="M108 95V68m-8 9 8-9 8 9M220 176h67V68m-8 9 8-9 8 9"/>
+    <path d="M135 40h58m-10-10 10 10-10 10m-38-20-10 10 10 10"/>
+  </g>
+  <g stroke-width="4">
+    <rect x="20" y="18" width="101" height="43" rx="10" fill="#e6eefa" stroke="#648ac4"/>
+    <rect x="206" y="18" width="101" height="43" rx="10" fill="#d4f2eb" stroke="#238475"/>
+    <rect x="13" y="97" width="243" height="43" rx="8" fill="#e6eefa" stroke="#648ac4"/>
+    <rect x="13" y="180" width="243" height="43" rx="8" fill="#d4f2eb" stroke="#238475"/>
+  </g>
+  <g fill="#4774bc">
+    <path d="M32 27h13v25H32zM54 27h13v25H54zM76 27h13v25H76zM98 27h12v25H98z"/>
+    <path d="M36 107h40v22H36zM142 107h40v22h-40zM195 107h40v22h-40z"/>
+  </g>
+  <g fill="#238475">
+    <path d="M218 27h13v25h-13zM240 27h13v25h-13zM262 27h13v25h-13zM284 27h12v25h-12z"/>
+    <path d="M89 190h40v22H89zM142 190h40v22h-40zM195 190h40v22h-40z"/>
+  </g>
+  <path d="M89 107h40v22H89zM36 190h40v22H36z" fill="#d47b35"/>
+</svg>

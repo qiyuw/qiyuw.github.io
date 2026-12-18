@@ -1,0 +1,5 @@
+<strong>{{ include.paper.short_title | default: include.paper.title | escape }}</strong>
+<span class="paper-tags">
+  {% if include.paper.venue %}<span>{{ include.paper.venue | escape }}</span>{% endif %}
+  {% if include.paper.oral %}<span class="oral">Oral</span>{% endif %}
+</span>
