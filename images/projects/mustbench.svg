@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title id="title">MusTBench temporal source grounding</title>
+  <desc id="desc">On a three-minute timeline the first electric guitar passage begins at 0:45. Teal segments mark guitar activity.</desc>
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round" transform="rotate(44 53 44)">
+    <path d="M48 17l-1-13 6-9 7 2-2 15-2 5v39h-8z" fill="#f6c488" stroke="#754523" stroke-width="2.8"/>
+    <path d="M44 4h4m-4 8h4M58 7h4M58 0h4" stroke="#754523" stroke-width="3"/>
+    <path d="M47 42q-9 6-13-5-7 7-2 18 2 5-2 12-6 19 20 21 25 1 24-19-1-6-5-10-4-5 1-13 3-6-3-13-1 13-11 11l-1 12h-7z" fill="#f8af61" stroke="#ae5627" stroke-width="3.2"/>
+    <path d="M47 18h10v40H47z" fill="#42576b"/>
+    <path d="M48 26h8m-8 8h8m-8 8h8" stroke="#d9e1ec" stroke-width="2"/>
+    <path d="M45 58h14m-15 10h16" stroke="#243950" stroke-width="4"/>
+    <circle cx="64" cy="74" r="3" fill="#fff"/>
+  </g>
+  <g fill="#243950" font-family="Arial, sans-serif" font-size="25" text-anchor="middle">
+    <text x="196" y="37">When does the</text>
+    <text x="196" y="66">guitar start?</text>
+  </g>
+  <rect x="90" y="84" width="26.5" height="84" rx="4" fill="#d4f2eb"/>
+  <path d="M18 126H302" stroke="#dfd4ef" stroke-width="2.5"/>
+  <path d="M20 123v6 M25 120v12 M30 112v28 M35 119v14 M40 122v8 M45 115v22 M50 111v30 M55 108v36 M60 120v12 M65 114v24 M70 118v16 M75 121v10 M80 123v6 M85 115v22 M90 104v44 M95 92v68 M100 98v56 M105 105v42 M110 116v20 M115 100v52 M120 108v36 M125 120v12 M130 117v18 M135 112v28 M140 118v16 M145 120v12 M150 122v8 M155 108v36 M160 97v58 M165 107v38 M170 118v16 M175 101v50 M180 91v70 M185 95v62 M190 111v30 M195 117v18 M200 119v14 M205 108v36 M210 112v28 M215 121v10 M220 122v8 M225 114v24 M230 106v40 M235 110v32 M240 117v18 M245 121v10 M250 122v8 M255 117v18 M260 104v44 M265 99v54 M270 106v40 M275 113v26 M280 111v30 M285 119v14 M290 117v18 M295 121v10 M300 123v6" stroke="#8661b0" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M90 173h26m15 0h12m25 0h40m29 0h12m16 0h32" stroke="#238475" stroke-width="8" fill="none"/>
+  <path d="M20 197v-11m0 5h280m0-5v11M160 186v11m70-11v11" stroke="#738499" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M90 91v108" stroke="#116f62" stroke-width="3.5"/>
+  <path d="M81 82h18v7l-9 10-9-10z" fill="#16836d"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="21" fill="#54667a">
+    <text x="31" y="225">0:00</text>
+    <text x="95" y="226" fill="#117769" font-weight="bold" font-size="25">0:45</text>
+    <text x="290" y="225">3:00</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title id="title">MCA and composed image retrieval</title>
+  <desc id="desc">An orange convertible in snow is paired with a request to raise the roof and remove the snow. Only the result on the right satisfies both the image and the text.</desc>
+  <defs>
+    <g id="car" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M15 66h104" stroke="#526576" stroke-width="3" opacity=".3"/>
+      <path d="M15 61l2-10q1-4 7-5l17-4h70q6 0 7 6l3 13-5 2H20z" fill="#f7a350" stroke="#9d4a22" stroke-width="2.5"/>
+      <path d="M20 55h98v6H20z" fill="#e07731"/>
+      <path d="M19 49h12l-4 5h-9" fill="#fffae8"/>
+      <path d="M111 47h6l1 6h-7z" fill="#ac462c"/>
+      <path d="M50 59h35M69 47h7" stroke="#9d4a22" stroke-width="2.6"/>
+      <circle cx="37" cy="60" r="11.5" fill="#293d51"/>
+      <circle cx="98" cy="60" r="11.5" fill="#293d51"/>
+      <circle cx="37" cy="60" r="5" fill="#f2f5f9"/>
+      <circle cx="98" cy="60" r="5" fill="#f2f5f9"/>
+    </g>
+    <g id="snow">
+      <rect x="0" y="0" width="136" height="84" rx="9" fill="#dceafa"/>
+      <path d="M1 48L29 11l23 26 18-16 17 19 18-27 30 34v20H1z" fill="#8daed3"/>
+      <path d="M14 31L29 11l17 20-15-6-5 5-5-3zM92 33l13-20 16 18-10-2-7-5-6 8z" fill="#fff"/>
+      <path d="M1 57Q24 43 65 53t70-1v22q0 9-9 9H10q-9 0-9-9z" fill="#fff"/>
+      <path d="M6 61l12-4m92 17 17-6M11 74h13" fill="none" stroke="#bdd4ed" stroke-width="3" stroke-linecap="round"/>
+      <path d="M40 48l14-16h5M73 49l6-13h6v13" stroke="#31445a" stroke-width="4" stroke-linejoin="round" fill="#31445a"/>
+      <use xlink:href="#car"/>
+    </g>
+  </defs>
+  <rect width="320" height="240" fill="#fff"/>
+  <use xlink:href="#snow" x="10" y="10"/>
+  <rect x="10" y="10" width="136" height="84" rx="9" stroke="#648ac4" stroke-width="3" fill="none"/>
+  <path d="M152 52h16M160 44v16" stroke="#54667a" stroke-width="4" stroke-linecap="round"/>
+  <rect x="174" y="10" width="136" height="84" rx="9" fill="#f0eafa" stroke="#9272bd" stroke-width="3"/>
+  <g fill="#243950" font-family="Arial, sans-serif" text-anchor="middle" font-size="24">
+    <text x="242" y="46">Roof up,</text>
+    <text x="242" y="74">no snow</text>
+  </g>
+  <g stroke="#54667a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M78 98v14h164V98M160 112v16M78 137v-9h164v9M70 132l8 8 8-8m148 0 8 8 8-8"/>
+    <circle cx="160" cy="112" r="3" fill="#54667a"/>
+  </g>
+  <g transform="translate(10 146)">
+    <use xlink:href="#snow" transform="translate(136 0) scale(-1 1)"/>
+    <rect width="136" height="84" rx="9" fill="none" stroke="#a9b9cb" stroke-width="3"/>
+    <circle cx="119" cy="14" r="16" fill="#c5584e" stroke="#fff" stroke-width="3"/>
+    <path d="M113 8l12 12m0-12-12 12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(174 146)">
+    <rect width="136" height="84" rx="9" fill="#d6f3ed"/>
+    <circle cx="23" cy="19" r="10" fill="#ffbe52"/>
+    <path d="M2 52h132v22q0 8-9 8H11q-9 0-9-8z" fill="#c7d2de"/>
+    <path d="M11 76h19m29 0h19m29 0h18" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M39 43l17-18q2-2 6-2h29q4 0 7 4l13 16z" fill="#344b60" stroke="#283f53" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M48 41l12-13h12v13zm30 0V28h15l11 13z" fill="#b9e3ed"/>
+    <use xlink:href="#car"/>
+    <rect width="136" height="84" rx="9" stroke="#238475" stroke-width="3" fill="none"/>
+    <circle cx="119" cy="14" r="16" fill="#19836d" stroke="#fff" stroke-width="3"/>
+    <path d="M111 14l6 6 10-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

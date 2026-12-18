@@ -4,12 +4,12 @@
 # - Put images under /images/projects/.
 # - Add only verified public resources; announced but unavailable repositories stay empty.
 
-# Figure: https://arxiv.org/html/2607.08839v1/teaser.png
+# Original mop.png: https://arxiv.org/html/2607.08839v1/teaser.png
 - title: "Mixture of Probes"
   short_title: "MoP"
   venue: "NeurIPS 2026"
   description: "Learning from training-only privileged modalities through structured probing, improving multimodal LLMs when only one modality is available at inference."
-  image: "images/projects/mop.png"
+  image: "images/projects/mop.svg"
   paper_url: "https://neurips.cc/virtual/2026/poster/152647"
   code_url: "https://github.com/sony/MoP"
   model_url: "https://huggingface.co/dreilly/Mixture-of-Probes"
@@ -20,18 +20,18 @@
   short_title: "MCA"
   venue: "EMNLP 2026 Main, Oral"
   description: "Modality composition awareness reduces modality shortcuts and improves composed multimodal retrieval under distribution shifts."
-  image: "images/projects/mca.png"
+  image: "images/projects/mca.svg"
   paper_url: "https://aclanthology.org/2026.emnlp-main.246/"
   code_url: "https://github.com/sony/syn-omni#mca"
   data_url: ""
   project_url: ""
 
-# Figure: https://arxiv.org/html/2608.25575v1/main3.png
+# Original mllmclip.png: https://arxiv.org/html/2608.25575v1/main3.png
 - title: "MLLMCLIP"
   short_title: "MLLMCLIP"
   venue: "EMNLP 2026 Main"
   description: "Feature-level distillation transfers knowledge from multimodal LLMs to CLIP, improving compositional understanding and vision-language representations."
-  image: "images/projects/mllmclip.png"
+  image: "images/projects/mllmclip.svg"
   paper_url: "https://aclanthology.org/2026.emnlp-main.1187/"
   code_url: ""
   data_url: ""
@@ -49,7 +49,7 @@
   short_title: "MusT"
   venue: "Preprint 2026"
   description: "A music-expert-validated benchmark with five temporal grounding tasks, paired with MusT training to improve temporal understanding in music LLMs."
-  image: "images/projects/mustbench.png"
+  image: "images/projects/mustbench.svg"
   paper_url: "https://arxiv.org/abs/2605.29300"
   code_url: "https://github.com/sony/MusTBench"
   data_url: "https://github.com/sony/MusTBench/tree/main/benchmarks"
