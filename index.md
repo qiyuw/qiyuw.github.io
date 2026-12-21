@@ -23,7 +23,7 @@ I have published papers [More](/pubs) at conferences such as ACL, EMNLP, NAACL, 
 * 2026-12, [TTT2Reel](https://openreview.net/forum?id=HbH4HDbltM) and [PianoPoet](https://arxiv.org/abs/2612.11981) were accepted to **ICLR 2027**.
 * 2026-12, I presented [Mixture of Probes](https://dominickrei.github.io/Mixture-of-Probes/) at the [Sony booth](https://www.sony.com/en/SonyInfo/technology/Conference/NeurIPS2026/) at **NeurIPS 2026**.
 * 2026-11, I joined **Institute of Science Tokyo** as a researcher working on multilingual language model pre-training.
-* 2026-10, selected as a **NeurIPS 2026 Top Area Chair**.
+* 2026-10, selected as a **[NeurIPS 2026 Top Area Chair](https://neurips.cc/Conferences/2026/ProgramCommittee#evaluations-datasets-area-chair-top-evaluations-datasets-area-chairs)**.
 * 2026-10, I will serve as **Session Chair** for "Semantics: Lexical and Sentence-Level" at **EMNLP 2026**.
 * 2026-10, [Mixture of Probes: Learning with Privileged Modalities in Multimodal LLMs Through Probing](https://neurips.cc/virtual/2026/poster/152647) and [Searching Videos as Trees: Self-Correcting Agents for Grounded Long Video QA](https://neurips.cc/virtual/2026/poster/149784) are accepted to **NeurIPS 2026**.
 * 2026-08, 3 papers accepted to EMNLP 2026: [MCA: Modality Composition Awareness for Robust Composed Multimodal Retrieval](https://aclanthology.org/2026.emnlp-main.246/) (**Main, Oral**), [MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations](https://aclanthology.org/2026.emnlp-main.1187/) (**Main**), and [Syn-Omni: Structured Specialization and Progressive Collaboration for Omnimodal Embeddings](https://aclanthology.org/2026.findings-emnlp.1178/) (**Findings**).

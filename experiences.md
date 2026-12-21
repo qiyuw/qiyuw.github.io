@@ -78,7 +78,7 @@ Organizer of [GenProCC Workshop](https://genprocc.github.io/) at NeurIPS 2025.
 
 ### Awards and Other Experience
 
-NeurIPS 2026 Top Area Chair (2026).
+[NeurIPS 2026 Top Area Chair](https://neurips.cc/Conferences/2026/ProgramCommittee#evaluations-datasets-area-chair-top-evaluations-datasets-area-chairs) (2026).
 
 [ACL 2026 Outstanding Reviewer](https://2026.aclweb.org/program/outstanding_reviewers/) (Top 1.4%, 2026).
 
